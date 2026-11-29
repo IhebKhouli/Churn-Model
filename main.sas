@@ -68,8 +68,7 @@ proc sql;
                        (sum(incoming_revenue)) as incoming_revenue,
                        sum(number_of_recharges) as number_of_recharges,
                        sum(number_of_reactivations) as number_of_reactivations,
-                       sum(mou_onnet)+sum(mou_offnet_mobile)+sum(mou_offnet_fix)+sum(mou_international)+sum(mou_onnet)
-                       +sum(mou_offnet_mobile)+sum(mou_offnet_fix)+sum(mou_international) as mou,
+                       sum(mou_onnet)+sum(mou_offnet_mobile)+sum(mou_offnet_fix)+sum(mou_international) as mou,
                        sum(bonus_on_consumption_revenue)+sum(bonus_on_refill_revenue)+sum(bonus_on_refill_flash_revenue) as bonus,
                        sum(total_data_revenu_amount)+sum(total_voice_revenu_amount)+sum(arpu_out_without_bonus) as revenu_amount,
                        sum(data_trafic_volume) as data_trafic,
